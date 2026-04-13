@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusBuy | College Marketplace (Demo)</title>
+    <meta name="description" content="Buy and sell products within your campus community safely and easily.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="brand">
+            <a href="index.html">CampusBuy</a>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#" class="btn" style="padding: 0.4rem 1rem;">Sign Up</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+
+<div style="text-align: center; margin-bottom: 3rem;">
+    <h1 style="font-size: 3.5rem; margin-bottom: 1rem; color: var(--primary-color); font-weight: 800; letter-spacing: -1.5px;">Campus Marketplace</h1>
+    <p style="color: var(--text-secondary); font-size: 1.2rem; max-width: 600px; margin: 0 auto; margin-bottom: 2rem;">Buy and sell within your student community. Safe, easy, and fast.</p>
+    
+    <!-- Search Bar (Static Demo) -->
+    <div style="display: flex; justify-content: center; max-width: 500px; margin: 0 auto; gap: 0.5rem;">
+        <input type="text" placeholder="Search for books, electronics, etc..." style="flex: 1; padding: 0.8rem 1rem; border-radius: 8px; border: 1px solid var(--border-color); background: #FFFFFF; color: var(--text-primary); font-size: 1rem; outline: none;">
+        <button type="button" class="btn" style="padding: 0.8rem 1.5rem;">Search</button>
+    </div>
+</div>
+
+<div class="product-grid">
+    <!-- Mock Product 1 -->
+    <div class="product-card">
+        <div class="product-image" style="display: flex; align-items: center; justify-content: center; background: #f0f0f0;">
+            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500&auto=format&fit=crop&q=60" alt="Textbook" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+            <h3 class="product-title">Introduction to Algorithms</h3>
+            <div class="product-price">Rs 1,200.00 /=</div>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem; flex: 1;">
+                Hardcover edition, like new. Perfect for computer science students.
+            </p>
+            <div style="display:flex; justify-content: space-between; align-items: center;">
+                <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.9rem;">View Details</a>
+            </div>
+            <div class="product-meta">Listed by John Doe</div>
+        </div>
+    </div>
+
+    <!-- Mock Product 2 -->
+    <div class="product-card">
+        <div class="product-image" style="display: flex; align-items: center; justify-content: center; background: #f0f0f0;">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=60" alt="Laptop" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+            <h3 class="product-title">MacBook Air M1</h3>
+            <div class="product-price">Rs 85,000.00 /=</div>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem; flex: 1;">
+                8GB RAM, 256GB SSD. Battery health 95%. Space Grey.
+            </p>
+            <div style="display:flex; justify-content: space-between; align-items: center;">
+                <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.9rem;">View Details</a>
+            </div>
+            <div class="product-meta">Listed by Jane Smith</div>
+        </div>
+    </div>
+
+    <!-- Mock Product 3 -->
+    <div class="product-card">
+        <div class="product-image" style="display: flex; align-items: center; justify-content: center; background: #f0f0f0;">
+            <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=500&auto=format&fit=crop&q=60" alt="Desk Lamp" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="product-info">
+            <h3 class="product-title">LED Desk Lamp</h3>
+            <div class="product-price">Rs 450.00 /=</div>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem; flex: 1;">
+                Adjustable brightness and color temperature. USB powered.
+            </p>
+            <div style="display:flex; justify-content: space-between; align-items: center;">
+                <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.9rem;">View Details</a>
+                <span style="background: var(--danger); color: white; padding: 0.3rem 0.6rem; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">SOLD</span>
+            </div>
+            <div class="product-meta">Listed by Mike Ross</div>
+        </div>
+    </div>
+</div>
+
+    </main>
+    <footer style="text-align: center; padding: 2rem; background: var(--surface-color); margin-top: 4rem; border-top: 1px solid var(--border-color);">
+        <p>&copy; 2026 CampusBuy | Designed for College Students</p>
+    </footer>
+</body>
+</html>
